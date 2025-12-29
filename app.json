@@ -50,8 +50,8 @@
           "androidAppId": "ca-app-pub-3581337061010191~7236708130",
           "iosAppId": "ca-app-pub-3581337061010191~5427150057"
         }
-      ]
-    ],
+        ],
+    ],  
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
